@@ -6,8 +6,8 @@ backend = "comfyui"
 # Install the same two extensions on your own SwarmUI too: that is what puts their settings in the UI.
 [[extensions]]
 folder = "SwarmUI-PostRender"
-repo = "https://github.com/HellerCommaA/SwarmUI-PostRender"
-commit = "9568ea739561cefc5f1709433650313c53717c05"
+repo = "https://github.com/kalebbroo/SwarmUI-PostRender"
+commit = "d988574c3f4f4c43e106fcae7dcc42e5ec8fa3f7"
 
 [[extensions]]
 folder = "SwarmUI-WildcardImporter"
