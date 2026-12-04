@@ -1,0 +1,38 @@
+schema_version = 1
+name = "anima-postrender-wildcards"
+description = "Anima base 1.0 with the PostRender and WildcardImporter extensions, on a ComfyUI worker"
+backend = "comfyui"
+
+# Install the same two extensions on your own SwarmUI too: that is what puts their settings in the UI.
+[[extensions]]
+folder = "SwarmUI-PostRender"
+repo = "https://github.com/HellerCommaA/SwarmUI-PostRender"
+commit = "9568ea739561cefc5f1709433650313c53717c05"
+
+[[extensions]]
+folder = "SwarmUI-WildcardImporter"
+repo = "https://github.com/bman654/SwarmUI-WildcardImporter"
+commit = "bc2d30ea75d4fc2714a492668a7c26b35a7a82f7"
+
+# PostRender's effects run through these ComfyUI nodes.
+[[nodes]]
+folder = "comfyui-propost"
+repo = "https://github.com/HellerCommaA/comfyui-propost"
+commit = "7ff84e8dcabe4ce42215594f6d7137d74279b1ac"
+
+# The three Anima files, all from hartsy.ai. The text encoder and VAE use the names SwarmUI looks for, so it does not
+# download them again on a worker.
+[[models]]
+path = "diffusion_models/anima-1_0-anima-base-bf16.safetensors"
+sha256 = "bd43b7cffe1ed1153d9c41e7beb2f18cb1273eafbaa3af3edd6a173dc90a006e"
+url = "https://hartsy.ai/download/534fb1ab-bea6-4e1e-86d6-d1f6fbbcc395?type=model"
+
+[[models]]
+path = "text_encoders/qwen_3_600m.safetensors"
+sha256 = "cd2a512003e2f9f3cd3c32a9c3573f820bb28c940f73c57b1ddaa983d9223eba"
+url = "https://hartsy.ai/download/61f5ffd7-9a46-4e3a-8b72-972be6f25d28?type=model"
+
+[[models]]
+path = "VAE/QwenImage/qwen_image_vae.safetensors"
+sha256 = "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f"
+url = "https://hartsy.ai/download/b2b3a594-6ebe-4ecc-9ab6-fca7a6f2b5cc?type=model"
