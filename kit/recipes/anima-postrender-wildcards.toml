@@ -7,7 +7,7 @@ backend = "comfyui"
 [[extensions]]
 folder = "SwarmUI-PostRender"
 repo = "https://github.com/kalebbroo/SwarmUI-PostRender"
-commit = "d988574c3f4f4c43e106fcae7dcc42e5ec8fa3f7"
+commit = "1998953eca812b0a3d36ee0e57c15b8cfd497753"
 
 [[extensions]]
 folder = "SwarmUI-WildcardImporter"
